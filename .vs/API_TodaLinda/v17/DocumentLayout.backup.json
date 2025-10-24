@@ -1,0 +1,655 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A67A5C9F-F98F-4864-A644-D2AE8AE9B642}|API_TodaLinda\\API_TodaLinda.csproj|c:\\users\\senai3em\\desktop\\api_todalinda\\api_todalinda\\api_todalinda\\controllers\\produtocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A67A5C9F-F98F-4864-A644-D2AE8AE9B642}|API_TodaLinda\\API_TodaLinda.csproj|solutionrelative:api_todalinda\\controllers\\produtocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A67A5C9F-F98F-4864-A644-D2AE8AE9B642}|API_TodaLinda\\API_TodaLinda.csproj|c:\\users\\senai3em\\desktop\\api_todalinda\\api_todalinda\\api_todalinda\\dtos\\produtocomcategoriadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A67A5C9F-F98F-4864-A644-D2AE8AE9B642}|API_TodaLinda\\API_TodaLinda.csproj|solutionrelative:api_todalinda\\dtos\\produtocomcategoriadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Migrations\\20251024160734_AddBanco001.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:API_TodaLinda\\Migrations\\20251024160734_AddBanco001.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A67A5C9F-F98F-4864-A644-D2AE8AE9B642}|API_TodaLinda\\API_TodaLinda.csproj|c:\\users\\senai3em\\desktop\\api_todalinda\\api_todalinda\\api_todalinda\\models\\inputmodels\\produtoinputmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A67A5C9F-F98F-4864-A644-D2AE8AE9B642}|API_TodaLinda\\API_TodaLinda.csproj|solutionrelative:api_todalinda\\models\\inputmodels\\produtoinputmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A67A5C9F-F98F-4864-A644-D2AE8AE9B642}|API_TodaLinda\\API_TodaLinda.csproj|c:\\users\\senai3em\\desktop\\api_todalinda\\api_todalinda\\api_todalinda\\models\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A67A5C9F-F98F-4864-A644-D2AE8AE9B642}|API_TodaLinda\\API_TodaLinda.csproj|solutionrelative:api_todalinda\\models\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A67A5C9F-F98F-4864-A644-D2AE8AE9B642}|API_TodaLinda\\API_TodaLinda.csproj|c:\\users\\senai3em\\desktop\\api_todalinda\\api_todalinda\\api_todalinda\\controllers\\itenspedidoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A67A5C9F-F98F-4864-A644-D2AE8AE9B642}|API_TodaLinda\\API_TodaLinda.csproj|solutionrelative:api_todalinda\\controllers\\itenspedidoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A67A5C9F-F98F-4864-A644-D2AE8AE9B642}|API_TodaLinda\\API_TodaLinda.csproj|c:\\users\\senai3em\\desktop\\api_todalinda\\api_todalinda\\api_todalinda\\data\\context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A67A5C9F-F98F-4864-A644-D2AE8AE9B642}|API_TodaLinda\\API_TodaLinda.csproj|solutionrelative:api_todalinda\\data\\context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A67A5C9F-F98F-4864-A644-D2AE8AE9B642}|API_TodaLinda\\API_TodaLinda.csproj|c:\\users\\senai3em\\desktop\\api_todalinda\\api_todalinda\\api_todalinda\\models\\inputmodels\\itempedidoinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A67A5C9F-F98F-4864-A644-D2AE8AE9B642}|API_TodaLinda\\API_TodaLinda.csproj|solutionrelative:api_todalinda\\models\\inputmodels\\itempedidoinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A67A5C9F-F98F-4864-A644-D2AE8AE9B642}|API_TodaLinda\\API_TodaLinda.csproj|c:\\users\\senai3em\\desktop\\api_todalinda\\api_todalinda\\api_todalinda\\dtos\\categoriadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A67A5C9F-F98F-4864-A644-D2AE8AE9B642}|API_TodaLinda\\API_TodaLinda.csproj|solutionrelative:api_todalinda\\dtos\\categoriadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A67A5C9F-F98F-4864-A644-D2AE8AE9B642}|API_TodaLinda\\API_TodaLinda.csproj|c:\\users\\senai3em\\desktop\\api_todalinda\\api_todalinda\\api_todalinda\\migrations\\20251009131833_adicionandobanco.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A67A5C9F-F98F-4864-A644-D2AE8AE9B642}|API_TodaLinda\\API_TodaLinda.csproj|solutionrelative:api_todalinda\\migrations\\20251009131833_adicionandobanco.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A67A5C9F-F98F-4864-A644-D2AE8AE9B642}|API_TodaLinda\\API_TodaLinda.csproj|c:\\users\\senai3em\\desktop\\api_todalinda\\api_todalinda\\api_todalinda\\controllers\\pedidoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A67A5C9F-F98F-4864-A644-D2AE8AE9B642}|API_TodaLinda\\API_TodaLinda.csproj|solutionrelative:api_todalinda\\controllers\\pedidoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A67A5C9F-F98F-4864-A644-D2AE8AE9B642}|API_TodaLinda\\API_TodaLinda.csproj|c:\\users\\senai3em\\desktop\\api_todalinda\\api_todalinda\\api_todalinda\\migrations\\contextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A67A5C9F-F98F-4864-A644-D2AE8AE9B642}|API_TodaLinda\\API_TodaLinda.csproj|solutionrelative:api_todalinda\\migrations\\contextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A67A5C9F-F98F-4864-A644-D2AE8AE9B642}|API_TodaLinda\\API_TodaLinda.csproj|c:\\users\\senai3em\\desktop\\api_todalinda\\api_todalinda\\api_todalinda\\models\\itenspedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A67A5C9F-F98F-4864-A644-D2AE8AE9B642}|API_TodaLinda\\API_TodaLinda.csproj|solutionrelative:api_todalinda\\models\\itenspedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A67A5C9F-F98F-4864-A644-D2AE8AE9B642}|API_TodaLinda\\API_TodaLinda.csproj|c:\\users\\senai3em\\desktop\\api_todalinda\\api_todalinda\\api_todalinda\\models\\pedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A67A5C9F-F98F-4864-A644-D2AE8AE9B642}|API_TodaLinda\\API_TodaLinda.csproj|solutionrelative:api_todalinda\\models\\pedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A67A5C9F-F98F-4864-A644-D2AE8AE9B642}|API_TodaLinda\\API_TodaLinda.csproj|c:\\users\\senai3em\\desktop\\api_todalinda\\api_todalinda\\api_todalinda\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A67A5C9F-F98F-4864-A644-D2AE8AE9B642}|API_TodaLinda\\API_TodaLinda.csproj|solutionrelative:api_todalinda\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A67A5C9F-F98F-4864-A644-D2AE8AE9B642}|API_TodaLinda\\API_TodaLinda.csproj|c:\\users\\senai3em\\desktop\\api_todalinda\\api_todalinda\\api_todalinda\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A67A5C9F-F98F-4864-A644-D2AE8AE9B642}|API_TodaLinda\\API_TodaLinda.csproj|solutionrelative:api_todalinda\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A67A5C9F-F98F-4864-A644-D2AE8AE9B642}|API_TodaLinda\\API_TodaLinda.csproj|c:\\users\\senai3em\\desktop\\api_todalinda\\api_todalinda\\api_todalinda\\models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A67A5C9F-F98F-4864-A644-D2AE8AE9B642}|API_TodaLinda\\API_TodaLinda.csproj|solutionrelative:api_todalinda\\models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A67A5C9F-F98F-4864-A644-D2AE8AE9B642}|API_TodaLinda\\API_TodaLinda.csproj|c:\\users\\senai3em\\desktop\\api_todalinda\\api_todalinda\\api_todalinda\\models\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A67A5C9F-F98F-4864-A644-D2AE8AE9B642}|API_TodaLinda\\API_TodaLinda.csproj|solutionrelative:api_todalinda\\models\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A67A5C9F-F98F-4864-A644-D2AE8AE9B642}|API_TodaLinda\\API_TodaLinda.csproj|c:\\users\\senai3em\\desktop\\api_todalinda\\api_todalinda\\api_todalinda\\models\\viewmodels\\produtoviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A67A5C9F-F98F-4864-A644-D2AE8AE9B642}|API_TodaLinda\\API_TodaLinda.csproj|solutionrelative:api_todalinda\\models\\viewmodels\\produtoviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A67A5C9F-F98F-4864-A644-D2AE8AE9B642}|API_TodaLinda\\API_TodaLinda.csproj|c:\\users\\senai3em\\desktop\\api_todalinda\\api_todalinda\\api_todalinda\\models\\viewmodels\\clienteviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A67A5C9F-F98F-4864-A644-D2AE8AE9B642}|API_TodaLinda\\API_TodaLinda.csproj|solutionrelative:api_todalinda\\models\\viewmodels\\clienteviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A67A5C9F-F98F-4864-A644-D2AE8AE9B642}|API_TodaLinda\\API_TodaLinda.csproj|c:\\users\\senai3em\\desktop\\api_todalinda\\api_todalinda\\api_todalinda\\models\\viewmodels\\categoriaviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A67A5C9F-F98F-4864-A644-D2AE8AE9B642}|API_TodaLinda\\API_TodaLinda.csproj|solutionrelative:api_todalinda\\models\\viewmodels\\categoriaviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A67A5C9F-F98F-4864-A644-D2AE8AE9B642}|API_TodaLinda\\API_TodaLinda.csproj|c:\\users\\senai3em\\desktop\\api_todalinda\\api_todalinda\\api_todalinda\\models\\inputmodels\\pedidoinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A67A5C9F-F98F-4864-A644-D2AE8AE9B642}|API_TodaLinda\\API_TodaLinda.csproj|solutionrelative:api_todalinda\\models\\inputmodels\\pedidoinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A67A5C9F-F98F-4864-A644-D2AE8AE9B642}|API_TodaLinda\\API_TodaLinda.csproj|c:\\users\\senai3em\\desktop\\api_todalinda\\api_todalinda\\api_todalinda\\models\\inputmodels\\clienteinputmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A67A5C9F-F98F-4864-A644-D2AE8AE9B642}|API_TodaLinda\\API_TodaLinda.csproj|solutionrelative:api_todalinda\\models\\inputmodels\\clienteinputmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A67A5C9F-F98F-4864-A644-D2AE8AE9B642}|API_TodaLinda\\API_TodaLinda.csproj|c:\\users\\senai3em\\desktop\\api_todalinda\\api_todalinda\\api_todalinda\\models\\inputmodels\\categoriainputmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A67A5C9F-F98F-4864-A644-D2AE8AE9B642}|API_TodaLinda\\API_TodaLinda.csproj|solutionrelative:api_todalinda\\models\\inputmodels\\categoriainputmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A67A5C9F-F98F-4864-A644-D2AE8AE9B642}|API_TodaLinda\\API_TodaLinda.csproj|c:\\users\\senai3em\\desktop\\api_todalinda\\api_todalinda\\api_todalinda\\dtos\\itempedidosdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A67A5C9F-F98F-4864-A644-D2AE8AE9B642}|API_TodaLinda\\API_TodaLinda.csproj|solutionrelative:api_todalinda\\dtos\\itempedidosdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A67A5C9F-F98F-4864-A644-D2AE8AE9B642}|API_TodaLinda\\API_TodaLinda.csproj|c:\\users\\senai3em\\desktop\\api_todalinda\\api_todalinda\\api_todalinda\\controllers\\clientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A67A5C9F-F98F-4864-A644-D2AE8AE9B642}|API_TodaLinda\\API_TodaLinda.csproj|solutionrelative:api_todalinda\\controllers\\clientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A67A5C9F-F98F-4864-A644-D2AE8AE9B642}|API_TodaLinda\\API_TodaLinda.csproj|c:\\users\\senai3em\\desktop\\api_todalinda\\api_todalinda\\api_todalinda\\controllers\\categoriascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A67A5C9F-F98F-4864-A644-D2AE8AE9B642}|API_TodaLinda\\API_TodaLinda.csproj|solutionrelative:api_todalinda\\controllers\\categoriascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A67A5C9F-F98F-4864-A644-D2AE8AE9B642}|API_TodaLinda\\API_TodaLinda.csproj|c:\\users\\senai3em\\desktop\\api_todalinda\\api_todalinda\\api_todalinda\\migrations\\20251009131833_adicionandobanco.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A67A5C9F-F98F-4864-A644-D2AE8AE9B642}|API_TodaLinda\\API_TodaLinda.csproj|solutionrelative:api_todalinda\\migrations\\20251009131833_adicionandobanco.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A67A5C9F-F98F-4864-A644-D2AE8AE9B642}|API_TodaLinda\\API_TodaLinda.csproj|c:\\users\\senai3em\\desktop\\api_todalinda\\api_todalinda\\api_todalinda\\dtos\\pedidodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A67A5C9F-F98F-4864-A644-D2AE8AE9B642}|API_TodaLinda\\API_TodaLinda.csproj|solutionrelative:api_todalinda\\dtos\\pedidodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Migrations\\20251009124923_AlterandoNull03.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:API_TodaLinda\\Migrations\\20251009124923_AlterandoNull03.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Migrations\\20251009123928_AlterandoNull02.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:API_TodaLinda\\Migrations\\20251009123928_AlterandoNull02.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Migrations\\20251009121423_AlterandoNull.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:API_TodaLinda\\Migrations\\20251009121423_AlterandoNull.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Migrations\\20251003113919_AdicionandoBanco02.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:API_TodaLinda\\Migrations\\20251003113919_AdicionandoBanco02.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Migrations\\20251003113903_AdicionandoBanco01.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:API_TodaLinda\\Migrations\\20251003113903_AdicionandoBanco01.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Migrations\\20251003113742_AdicionandoBanco.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:API_TodaLinda\\Migrations\\20251003113742_AdicionandoBanco.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Migrations\\20251003113346_AlterandoItemPedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:API_TodaLinda\\Migrations\\20251003113346_AlterandoItemPedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Migrations\\20251003111900_AjustandoCliente01.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:API_TodaLinda\\Migrations\\20251003111900_AjustandoCliente01.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Migrations\\20251003111635_AjustandoCliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:API_TodaLinda\\Migrations\\20251003111635_AjustandoCliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "20251024160734_AddBanco001.cs",
+              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Migrations\\20251024160734_AddBanco001.cs",
+              "RelativeDocumentMoniker": "API_TodaLinda\\Migrations\\20251024160734_AddBanco001.cs",
+              "ToolTip": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Migrations\\20251024160734_AddBanco001.cs",
+              "RelativeToolTip": "API_TodaLinda\\Migrations\\20251024160734_AddBanco001.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T16:07:34.188Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProdutoController.cs",
+              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Controllers\\ProdutoController.cs",
+              "RelativeDocumentMoniker": "API_TodaLinda\\Controllers\\ProdutoController.cs",
+              "ToolTip": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Controllers\\ProdutoController.cs",
+              "RelativeToolTip": "API_TodaLinda\\Controllers\\ProdutoController.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAAAEcAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T12:38:47.629Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ItensPedidosController.cs",
+              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Controllers\\ItensPedidosController.cs",
+              "RelativeDocumentMoniker": "API_TodaLinda\\Controllers\\ItensPedidosController.cs",
+              "ToolTip": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Controllers\\ItensPedidosController.cs",
+              "RelativeToolTip": "API_TodaLinda\\Controllers\\ItensPedidosController.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAiwEkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-12T10:37:58.144Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CategoriaDTO.cs",
+              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\DTOs\\CategoriaDTO.cs",
+              "RelativeDocumentMoniker": "API_TodaLinda\\DTOs\\CategoriaDTO.cs",
+              "ToolTip": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\DTOs\\CategoriaDTO.cs",
+              "RelativeToolTip": "API_TodaLinda\\DTOs\\CategoriaDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T11:46:21.853Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ItemPedidoInput.cs",
+              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Models\\InputModels\\ItemPedidoInput.cs",
+              "RelativeDocumentMoniker": "API_TodaLinda\\Models\\InputModels\\ItemPedidoInput.cs",
+              "ToolTip": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Models\\InputModels\\ItemPedidoInput.cs",
+              "RelativeToolTip": "API_TodaLinda\\Models\\InputModels\\ItemPedidoInput.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T11:25:12.199Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Migrations\\ContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "API_TodaLinda\\Migrations\\ContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Migrations\\ContextModelSnapshot.cs",
+              "RelativeToolTip": "API_TodaLinda\\Migrations\\ContextModelSnapshot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T15:48:57.337Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ItensPedido.cs",
+              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Models\\ItensPedido.cs",
+              "RelativeDocumentMoniker": "API_TodaLinda\\Models\\ItensPedido.cs",
+              "ToolTip": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Models\\ItensPedido.cs",
+              "RelativeToolTip": "API_TodaLinda\\Models\\ItensPedido.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T11:31:51.589Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProdutoComCategoriaDTO.cs",
+              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\DTOs\\ProdutoComCategoriaDTO.cs",
+              "RelativeDocumentMoniker": "API_TodaLinda\\DTOs\\ProdutoComCategoriaDTO.cs",
+              "ToolTip": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\DTOs\\ProdutoComCategoriaDTO.cs",
+              "RelativeToolTip": "API_TodaLinda\\DTOs\\ProdutoComCategoriaDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T15:45:17.582Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Context.cs",
+              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Data\\Context.cs",
+              "RelativeDocumentMoniker": "API_TodaLinda\\Data\\Context.cs",
+              "ToolTip": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Data\\Context.cs",
+              "RelativeToolTip": "API_TodaLinda\\Data\\Context.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T11:08:27.161Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Produto.cs",
+              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Models\\Produto.cs",
+              "RelativeDocumentMoniker": "API_TodaLinda\\Models\\Produto.cs",
+              "ToolTip": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Models\\Produto.cs",
+              "RelativeToolTip": "API_TodaLinda\\Models\\Produto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T12:07:37.167Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProdutoInputModel.cs",
+              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Models\\InputModels\\ProdutoInputModel.cs",
+              "RelativeDocumentMoniker": "API_TodaLinda\\Models\\InputModels\\ProdutoInputModel.cs",
+              "ToolTip": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Models\\InputModels\\ProdutoInputModel.cs",
+              "RelativeToolTip": "API_TodaLinda\\Models\\InputModels\\ProdutoInputModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T11:41:50.696Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "20251009131833_AdicionandoBanco.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Migrations\\20251009131833_AdicionandoBanco.Designer.cs",
+              "RelativeDocumentMoniker": "API_TodaLinda\\Migrations\\20251009131833_AdicionandoBanco.Designer.cs",
+              "ToolTip": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Migrations\\20251009131833_AdicionandoBanco.Designer.cs",
+              "RelativeToolTip": "API_TodaLinda\\Migrations\\20251009131833_AdicionandoBanco.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T15:50:45.256Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PedidosController.cs",
+              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Controllers\\PedidosController.cs",
+              "RelativeDocumentMoniker": "API_TodaLinda\\Controllers\\PedidosController.cs",
+              "ToolTip": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Controllers\\PedidosController.cs",
+              "RelativeToolTip": "API_TodaLinda\\Controllers\\PedidosController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T11:15:36.812Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Pedido.cs",
+              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Models\\Pedido.cs",
+              "RelativeDocumentMoniker": "API_TodaLinda\\Models\\Pedido.cs",
+              "ToolTip": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Models\\Pedido.cs",
+              "RelativeToolTip": "API_TodaLinda\\Models\\Pedido.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T11:38:41.412Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Models\\Cliente.cs",
+              "RelativeDocumentMoniker": "API_TodaLinda\\Models\\Cliente.cs",
+              "ToolTip": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Models\\Cliente.cs",
+              "RelativeToolTip": "API_TodaLinda\\Models\\Cliente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T15:19:21.348Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Categoria.cs",
+              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Models\\Categoria.cs",
+              "RelativeDocumentMoniker": "API_TodaLinda\\Models\\Categoria.cs",
+              "ToolTip": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Models\\Categoria.cs",
+              "RelativeToolTip": "API_TodaLinda\\Models\\Categoria.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T11:54:03.124Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ProdutoViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Models\\ViewModels\\ProdutoViewModel.cs",
+              "RelativeDocumentMoniker": "API_TodaLinda\\Models\\ViewModels\\ProdutoViewModel.cs",
+              "ToolTip": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Models\\ViewModels\\ProdutoViewModel.cs",
+              "RelativeToolTip": "API_TodaLinda\\Models\\ViewModels\\ProdutoViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T13:00:00.996Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ClienteViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Models\\ViewModels\\ClienteViewModel.cs",
+              "RelativeDocumentMoniker": "API_TodaLinda\\Models\\ViewModels\\ClienteViewModel.cs",
+              "ToolTip": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Models\\ViewModels\\ClienteViewModel.cs",
+              "RelativeToolTip": "API_TodaLinda\\Models\\ViewModels\\ClienteViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T11:16:19.874Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CategoriaViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Models\\ViewModels\\CategoriaViewModel.cs",
+              "RelativeDocumentMoniker": "API_TodaLinda\\Models\\ViewModels\\CategoriaViewModel.cs",
+              "ToolTip": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Models\\ViewModels\\CategoriaViewModel.cs",
+              "RelativeToolTip": "API_TodaLinda\\Models\\ViewModels\\CategoriaViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T11:56:28.915Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Program.cs",
+              "RelativeDocumentMoniker": "API_TodaLinda\\Program.cs",
+              "ToolTip": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Program.cs",
+              "RelativeToolTip": "API_TodaLinda\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T11:58:03.014Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\appsettings.json",
+              "RelativeDocumentMoniker": "API_TodaLinda\\appsettings.json",
+              "ToolTip": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\appsettings.json",
+              "RelativeToolTip": "API_TodaLinda\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAACKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-06-12T10:20:27.218Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "PedidoInput.cs",
+              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Models\\InputModels\\PedidoInput.cs",
+              "RelativeDocumentMoniker": "API_TodaLinda\\Models\\InputModels\\PedidoInput.cs",
+              "ToolTip": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Models\\InputModels\\PedidoInput.cs",
+              "RelativeToolTip": "API_TodaLinda\\Models\\InputModels\\PedidoInput.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T11:37:44.09Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ClienteInputModel.cs",
+              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Models\\InputModels\\ClienteInputModel.cs",
+              "RelativeDocumentMoniker": "API_TodaLinda\\Models\\InputModels\\ClienteInputModel.cs",
+              "ToolTip": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Models\\InputModels\\ClienteInputModel.cs",
+              "RelativeToolTip": "API_TodaLinda\\Models\\InputModels\\ClienteInputModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T15:45:40.701Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CategoriaInputModel.cs",
+              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Models\\InputModels\\CategoriaInputModel.cs",
+              "RelativeDocumentMoniker": "API_TodaLinda\\Models\\InputModels\\CategoriaInputModel.cs",
+              "ToolTip": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Models\\InputModels\\CategoriaInputModel.cs",
+              "RelativeToolTip": "API_TodaLinda\\Models\\InputModels\\CategoriaInputModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T12:59:15.924Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ClientesController.cs",
+              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Controllers\\ClientesController.cs",
+              "RelativeDocumentMoniker": "API_TodaLinda\\Controllers\\ClientesController.cs",
+              "ToolTip": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Controllers\\ClientesController.cs",
+              "RelativeToolTip": "API_TodaLinda\\Controllers\\ClientesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T11:03:50.215Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "CategoriasController.cs",
+              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Controllers\\CategoriasController.cs",
+              "RelativeDocumentMoniker": "API_TodaLinda\\Controllers\\CategoriasController.cs",
+              "ToolTip": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Controllers\\CategoriasController.cs",
+              "RelativeToolTip": "API_TodaLinda\\Controllers\\CategoriasController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T11:47:23.743Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ItemPedidosDTO.cs",
+              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\DTOs\\ItemPedidosDTO.cs",
+              "RelativeDocumentMoniker": "API_TodaLinda\\DTOs\\ItemPedidosDTO.cs",
+              "ToolTip": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\DTOs\\ItemPedidosDTO.cs",
+              "RelativeToolTip": "API_TodaLinda\\DTOs\\ItemPedidosDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T11:22:15.566Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "20251009131833_AdicionandoBanco.cs",
+              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Migrations\\20251009131833_AdicionandoBanco.cs",
+              "RelativeDocumentMoniker": "API_TodaLinda\\Migrations\\20251009131833_AdicionandoBanco.cs",
+              "ToolTip": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Migrations\\20251009131833_AdicionandoBanco.cs",
+              "RelativeToolTip": "API_TodaLinda\\Migrations\\20251009131833_AdicionandoBanco.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T13:18:33.137Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "20251009123928_AlterandoNull02.cs",
+              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Migrations\\20251009123928_AlterandoNull02.cs",
+              "RelativeDocumentMoniker": "API_TodaLinda\\Migrations\\20251009123928_AlterandoNull02.cs",
+              "ToolTip": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Migrations\\20251009123928_AlterandoNull02.cs",
+              "RelativeToolTip": "API_TodaLinda\\Migrations\\20251009123928_AlterandoNull02.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T12:39:28.741Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "20251009124923_AlterandoNull03.cs",
+              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Migrations\\20251009124923_AlterandoNull03.cs",
+              "RelativeDocumentMoniker": "API_TodaLinda\\Migrations\\20251009124923_AlterandoNull03.cs",
+              "ToolTip": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Migrations\\20251009124923_AlterandoNull03.cs",
+              "RelativeToolTip": "API_TodaLinda\\Migrations\\20251009124923_AlterandoNull03.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwAkAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T12:49:24.06Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "20251009121423_AlterandoNull.cs",
+              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Migrations\\20251009121423_AlterandoNull.cs",
+              "RelativeDocumentMoniker": "API_TodaLinda\\Migrations\\20251009121423_AlterandoNull.cs",
+              "ToolTip": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Migrations\\20251009121423_AlterandoNull.cs",
+              "RelativeToolTip": "API_TodaLinda\\Migrations\\20251009121423_AlterandoNull.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBEAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T12:14:24.029Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "PedidoDTO.cs",
+              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\DTOs\\PedidoDTO.cs",
+              "RelativeDocumentMoniker": "API_TodaLinda\\DTOs\\PedidoDTO.cs",
+              "ToolTip": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\DTOs\\PedidoDTO.cs",
+              "RelativeToolTip": "API_TodaLinda\\DTOs\\PedidoDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAUAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T12:54:32.226Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "20251003113919_AdicionandoBanco02.cs",
+              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Migrations\\20251003113919_AdicionandoBanco02.cs",
+              "RelativeDocumentMoniker": "API_TodaLinda\\Migrations\\20251003113919_AdicionandoBanco02.cs",
+              "ToolTip": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Migrations\\20251003113919_AdicionandoBanco02.cs",
+              "RelativeToolTip": "API_TodaLinda\\Migrations\\20251003113919_AdicionandoBanco02.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T11:39:19.792Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "20251003113903_AdicionandoBanco01.cs",
+              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Migrations\\20251003113903_AdicionandoBanco01.cs",
+              "RelativeDocumentMoniker": "API_TodaLinda\\Migrations\\20251003113903_AdicionandoBanco01.cs",
+              "ToolTip": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Migrations\\20251003113903_AdicionandoBanco01.cs",
+              "RelativeToolTip": "API_TodaLinda\\Migrations\\20251003113903_AdicionandoBanco01.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T11:39:03.777Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "20251003113742_AdicionandoBanco.cs",
+              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Migrations\\20251003113742_AdicionandoBanco.cs",
+              "RelativeDocumentMoniker": "API_TodaLinda\\Migrations\\20251003113742_AdicionandoBanco.cs",
+              "ToolTip": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Migrations\\20251003113742_AdicionandoBanco.cs",
+              "RelativeToolTip": "API_TodaLinda\\Migrations\\20251003113742_AdicionandoBanco.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T11:37:42.609Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "20251003113346_AlterandoItemPedido.cs",
+              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Migrations\\20251003113346_AlterandoItemPedido.cs",
+              "RelativeDocumentMoniker": "API_TodaLinda\\Migrations\\20251003113346_AlterandoItemPedido.cs",
+              "ToolTip": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Migrations\\20251003113346_AlterandoItemPedido.cs",
+              "RelativeToolTip": "API_TodaLinda\\Migrations\\20251003113346_AlterandoItemPedido.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T11:33:46.592Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "20251003111900_AjustandoCliente01.cs",
+              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Migrations\\20251003111900_AjustandoCliente01.cs",
+              "RelativeDocumentMoniker": "API_TodaLinda\\Migrations\\20251003111900_AjustandoCliente01.cs",
+              "ToolTip": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Migrations\\20251003111900_AjustandoCliente01.cs",
+              "RelativeToolTip": "API_TodaLinda\\Migrations\\20251003111900_AjustandoCliente01.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T11:19:00.658Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "20251003111635_AjustandoCliente.cs",
+              "DocumentMoniker": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Migrations\\20251003111635_AjustandoCliente.cs",
+              "RelativeDocumentMoniker": "API_TodaLinda\\Migrations\\20251003111635_AjustandoCliente.cs",
+              "ToolTip": "C:\\Users\\SENAI3EM\\Desktop\\API_TodaLinda\\API_TodaLinda\\API_TodaLinda\\Migrations\\20251003111635_AjustandoCliente.cs",
+              "RelativeToolTip": "API_TodaLinda\\Migrations\\20251003111635_AjustandoCliente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T11:16:35.923Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
